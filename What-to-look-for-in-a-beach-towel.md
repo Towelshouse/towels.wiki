@@ -1,4 +1,4 @@
-**Size and shape **
+**Size and shape**
 
 Most towels are square or rectangular. Beyond shape, you want a towel that has decent space to stretch out. [Oversized beach towels](https://www.towelsforthebeach.com/oversize-beach-towels/) can also double as sun protection (if you drape yours over your shoulders or across your legs).
 
